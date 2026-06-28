@@ -4,7 +4,7 @@
 
 I'm passionate about software development and enjoy building web applications while strengthening my problem-solving skills through Data Structures & Algorithms.
 
-Currently focused on learning **React**, building projects, and preparing for software engineering internships.
+Currently focused on learning **React**, building projects.
 ---
 
 ## 🚀 Currently Learning
