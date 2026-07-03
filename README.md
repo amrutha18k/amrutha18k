@@ -23,8 +23,8 @@ Currently focused on learning **React**, building projects.
 * C++
 * Java
 * JavaScript
-* HTML5
-* CSS3
+* HTML
+* CSS
 
 **Tools & Technologies**
 
