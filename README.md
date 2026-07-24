@@ -1,88 +1,79 @@
-# Hi there, I'm Amrutha 👋
 
-🎓 **B.Tech Computer Science Student** @ **SASTRA University**
+# ✨ Hey, I'm Amrutha.
 
-I'm passionate about software development and enjoy building web applications while strengthening my problem-solving skills through Data Structures & Algorithms.
+A **Computer Science** student at **SASTRA University**.
 
-Currently focused on learning **React**, building projects.
----
+Most of my time is currently split between two things:
 
-## 🚀 Currently Learning
+- Building web applications I'd actually enjoy using.
+- Solving DSA problems until they finally click.
 
-* React.js
-* Data Structures & Algorithms
-* Modern JavaScript (ES6+)
-* Git & GitHub
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Tech I Work With
 
-**Languages**
+### Frontend
+- React
+- JavaScript
+- HTML
+- CSS
 
-* C++
-* Java
-* JavaScript
-* HTML
-* CSS
+### Programming Languages
+- Java
+- C++
 
-**Tools & Technologies**
-
-* Git
-* GitHub
-* VS Code
-* Netlify
-
----
-
-## 📂 Featured Projects
-
-### 📚 Book Tracker
-
-A JavaScript application to organize and manage books.
-
-### 📝 Mini Productivity App
-
-A productivity dashboard featuring Notes, To-do List, and Calculator.
-
-### 🎮 Rock Paper Scissors Game
-
-An interactive browser game built using HTML, CSS and JavaScript.
-
-### 📺 YouTube Homepage Clone
-
-A responsive YouTube homepage clone built with HTML & CSS.
+### Tools
+- Git
+- GitHub
+- VS Code
+- Netlify
 
 ---
 
+# 🚀 Things I've Built
 
-## 📈 What I'm Working On
+## 🪄 Diagon Kart
 
-* Building better frontend projects
-* Solving LeetCode consistently
-* Improving my GitHub portfolio
+> *"What if Diagon Alley had an online store?"*
+
+Diagon Kart is a Harry Potter-inspired e-commerce experience built with React.
+
+Rather than creating another generic shopping website, I wanted to build something that felt immersive—where browsing magical products was just as enjoyable as buying them. From themed categories and responsive layouts to live search, ratings, and shopping cart functionality, every feature was designed to make the experience feel playful while applying real-world frontend concepts.
+
+### Highlights
+
+- ✨ Product catalogue
+- 🧙 Themed categories
+- 🔍 Live search
+- ⭐ Product ratings
+- 🛒 Shopping cart
+- 📱 Responsive design
+- ⚛️ Component-based React architecture
 
 ---
 
-## 📫 Connect
+## 🎮 Rock Paper Scissors
 
-* GitHub: https://github.com/amrutha18k
-* LinkedIn: https://www.linkedin.com/in/k185amruthasai/
+One of my earliest JavaScript projects—and the one that taught me that even a simple game can be a great way to understand DOM manipulation, event handling, and application state.
 
-Thanks for stopping by! 😊
+---
 
+## 📍 Right Now
 
-<!--
-**amrutha18k/amrutha18k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Building better frontend projects
+- Exploring React more deeply
+- Solving LeetCode consistently
+- Learning something new with every project
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🤝 Let's Connect
+
+- **GitHub:** https://github.com/amrutha18k
+- **LinkedIn:** https://www.linkedin.com/in/k185amruthasai/
+
+---
+
+> *Every repository here represents something I didn't know before I built it.*
+```
