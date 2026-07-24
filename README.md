@@ -75,5 +75,5 @@ One of my earliest JavaScript projects—and the one that taught me that even a 
 
 ---
 
-> *Every repository here represents something I didn't know before I built it.*
+ *Every repository here represents something I didn't know before I built it.*
 ```
